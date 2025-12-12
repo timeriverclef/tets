@@ -1,0 +1,5 @@
+{
+  "name": "2024届毕业生去向地图",
+  "description": "基于Excel数据的2024届毕业生去向可视化工具，提供地图分布、省份热力图及详细列表查询功能。",
+  "requestFramePermissions": []
+}
